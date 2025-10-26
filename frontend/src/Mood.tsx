@@ -33,16 +33,6 @@ const MoodTracker: React.FC = () => {
     fetchHistory();
   }, []);
 
-  const questions = [
-    "How have you been feeling physically in the past week?",
-    "How do you feel about your work/school progress?",
-    "How would you rate your social interactions recently?",
-    "How do you feel emotionally today?",
-    "Have you been getting enough rest lately?",
-    "How do you feel about your achievements recently?",
-    "How connected do you feel to your friends and family?",
-    "How satisfied are you with your personal growth?",
-  ];
 
   const handleAnswer = (score: number) => {
     const updated = [...answers, score];
@@ -52,6 +42,17 @@ const MoodTracker: React.FC = () => {
     } else {
       calculateMood(updated);
     }
+    const questions = [
+  "How have you been feeling physically this week?",
+  "How are you feeling emotionally today?",
+  "How satisfied are you with your sleep and rest lately?",
+  "How do you feel about your work or academic progress?",
+  "How connected do you feel to your friends and family recently?",
+  "How overwhelmed or stressed have you felt lately?",
+  "How confident do you feel about your recent actions or achievements?",
+  "How well have you been taking care of yourself (self-care habits)?",
+];
+
   };
 
   const calculateMood = async (finalAnswers: number[]) => {
