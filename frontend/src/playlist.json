@@ -1,0 +1,188 @@
+[
+  {
+    "category": "Meditation",
+    "icon": "🧘‍♂️",
+    "songs": [
+      {
+        "title": "Zen Garden",
+        "artist": "Nature Tones",
+        "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+      },
+      {
+        "title": "Inner Peace",
+        "artist": "Calm Studio",
+        "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3"
+      },
+      {
+        "title": "Breathe Easy",
+        "artist": "Serene Soul",
+        "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3"
+      },
+      {
+        "title": "Tranquil Mind",
+        "artist": "Deep Calm",
+        "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3"
+      },
+      {
+        "title": "Silent Bliss",
+        "artist": "Stillness",
+        "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3"
+      }
+    ]
+  },
+  {
+    "category": "Happy Vibes",
+    "icon": "😄",
+    "songs": [
+      {
+        "title": "Sunbeam",
+        "artist": "Happy Notes",
+        "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-6.mp3"
+      },
+      {
+        "title": "Smile Today",
+        "artist": "Bright Beats",
+        "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-7.mp3"
+      },
+      {
+        "title": "Joyride",
+        "artist": "Feel Good",
+        "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3"
+      },
+      {
+        "title": "Happy Hearts",
+        "artist": "Positive Pulse",
+        "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-9.mp3"
+      },
+      {
+        "title": "Celebrate Life",
+        "artist": "Vibe Up",
+        "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-10.mp3"
+      }
+    ]
+  },
+  {
+    "category": "Feel Good",
+    "icon": "🌈",
+    "songs": [
+      {
+        "title": "Warm Hug",
+        "artist": "Softy",
+        "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-11.mp3"
+      },
+      {
+        "title": "Comfort Zone",
+        "artist": "Snuggle Sound",
+        "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-12.mp3"
+      },
+      {
+        "title": "Cloud Nine",
+        "artist": "Dreamers",
+        "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-13.mp3"
+      },
+      {
+        "title": "Wholesome Day",
+        "artist": "Heartwarmers",
+        "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-14.mp3"
+      },
+      {
+        "title": "Uplift",
+        "artist": "Good Vibes Only",
+        "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-15.mp3"
+      }
+    ]
+  },
+  {
+    "category": "Relax & Chill",
+    "icon": "🛋️",
+    "songs": [
+      {
+        "title": "Lazy Lake",
+        "artist": "Smooth Flow",
+        "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-16.mp3"
+      },
+      {
+        "title": "Evening Breeze",
+        "artist": "Chillhop",
+        "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-17.mp3"
+      },
+      {
+        "title": "Night Drift",
+        "artist": "Lo-Fi Dreams",
+        "url": "https://open.spotify.com/embed/track/670Q8LiOaxeEvzE3dfgTlh"
+      },
+      {
+        "title": "Sofa Vibes",
+        "artist": "Layback",
+        "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-19.mp3"
+      },
+      {
+        "title": "Still Chill",
+        "artist": "The Loafers",
+        "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-20.mp3"
+      }
+    ]
+  },
+  {
+    "category": "Bollywood",
+    "icon": "🎬",
+    "songs": [
+      {
+        "title": "Tum Hi Ho (Cover)",
+        "artist": "AcousticSoul",
+        "url": "https://open.spotify.com/embed/track/56zZ48jdyY2oDXHVnwg5Di"
+      },
+      {
+        "title": "Kal Ho Naa Ho (Instrumental)",
+        "artist": "MelodyBeats",
+        "url": "https://open.spotify.com/embed/track/251PNRmJU9KcUnFQAB5t6I"
+      },
+      {
+        "title": "Tera Ban Jaunga (Lo-Fi)",
+        "artist": "Bollywood Chill",
+        "url": "https://open.spotify.com/embed/track/3oWxFNsXstcancCR1wODR4"
+      },
+      {
+        "title": "Raabta (Soft)",
+        "artist": "Slow India",
+        "url": "https://open.spotify.com/embed/track/6FjbAnaPRPwiP3sciEYctO"
+      },
+      {
+        "title": "Sanam Re (Lo-Fi)",
+        "artist": "Hindustani",
+        "url": "https://open.spotify.com/embed/track/0CVfovmUv7BnemOyTtOcbL"
+      }
+    ]
+  },
+  {
+    "category": "English",
+    "icon": "🎧",
+    "songs": [
+      {
+        "title": "Perfect (Cover)",
+        "artist": "Soft Strings",
+        "url": "https://open.spotify.com/embed/track/0tgVpDi06FyKpA1z0VMD4v"
+      },
+      {
+        "title": "Photograph (Acoustic)",
+        "artist": "Chill Covers",
+        "url": "https://open.spotify.com/embed/track/1HNkqx9Ahdgi1Ixy2xkKkL"
+      },
+      {
+        "title": "Shallow (Soft)",
+        "artist": "Dream Duo",
+        "url": "https://open.spotify.com/embed/track/2VxeLyX666F8uXCJ0dZF8B"
+      },
+      {
+        "title": "Let Her Go (Lo-Fi)",
+        "artist": "Indie Calm",
+        "url": "https://open.spotify.com/embed/track/5QO79kh1waicV47BqGRL3g"
+      },
+      {
+        "title": "Say You Won’t Let Go (Acoustic)",
+        "artist": "James Style",
+        "url": "https://open.spotify.com/embed/track/1gVgkEC0jG8pQ9g3lndFq1"
+      }
+    ]
+  }
+]

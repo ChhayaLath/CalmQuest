@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* .bg-beige {
+  @apply bg-[#f6e6d9];
+}
+
+.text-brown {
+  @apply text-[#8d6b4d];
+}
+
+.btn {
+  @apply px-4 py-2 bg-[#d9a066] text-white rounded-md hover:bg-[#b98352] transition;
+}
+
+.input {
+  @apply w-96 p-2 border border-gray-300 rounded-md;
+} */
